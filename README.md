@@ -9,6 +9,16 @@ COMP3019J Web 应用开发小组项目 · 酒店预订与前台管理系统
 
 ---
 
+## 项目预览
+
+<p align="center">
+  <img src="app/static/images/hotel-hero.jpg" alt="Hero Hotel" width="760">
+</p>
+
+| 客房 | 大堂 |
+| :---: | :---: |
+| <img src="app/static/images/room-king.jpg" alt="King Room" width="380"> | <img src="app/static/images/hotel-lobby.jpg" alt="Hotel Lobby" width="380"> |
+
 COMP3019J Group 6. The Flask application shares one MySQL 8 / InnoDB database across
 the guest portal and manager console. Pages use server-rendered Jinja, HTML and CSS.
 Forms use Flask-WTF CSRF protection and Flask-Login sessions.
@@ -188,3 +198,12 @@ The staff side is split into request routing, forms, read-only page data and tem
 The floor-plan layout is computed in Python and rendered as SVG by Jinja, with coverage for irregular floor capacities and text escaping tests.
 The backend, page templates, JavaScript, CSS, database models and migrations, tests, dependencies and local startup scripts all carry English comments describing their responsibilities, with additional explanations around key transactions and permissions.
 These cleanups preserve the existing business rules, locking, rollback, retry and price snapshots; no database schema migrations were added.
+
+## 团队分工
+
+| 成员 | 主要工作 |
+| --- | --- |
+| [@Q1jiu](https://github.com/Q1jiu) | 住客端状态轮询与前台通知、SVG 楼层平面图、房间库存与交互缺口补齐、算价与搜索 API、跨端数据流文档 |
+| [@GuDongRui](https://github.com/GuDongRui) | 住客端页面与预订流程、登录页、前台房态网格工作台、并发/压力测试与测试报告、前台任务分页、文档与注释英文化 |
+| [@ZJZTMNB](https://github.com/ZJZTMNB) | 前台工作台（入住/退房、Walk-in、维修封锁与改派、审批）、登录/注册页视觉设计、Logo 与 favicon |
+| [@George-ui-ai](https://github.com/George-ui-ai) | 经理工作台、房态搜索与价格预览、分房策略与并发锁/重试、页面重构与注释 |
