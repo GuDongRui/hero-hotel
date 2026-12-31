@@ -4,8 +4,8 @@
 
 $mysqlHome = Join-Path $env:USERPROFILE "mysql\mysql-8.0.29-winx64"
 $mysqld  = Join-Path $mysqlHome "bin\mysqld.exe"
-$basedir = $mysqlHome -replace '\', '/'
-$datadir = (Join-Path $env:USERPROFILE "mysql\data") -replace '\', '/'
+$basedir = $mysqlHome.Replace('\', '/')
+$datadir = (Join-Path $env:USERPROFILE "mysql\data").Replace('\', '/')
 
 $listening = Get-NetTCPConnection -LocalPort 3306 -State Listen -ErrorAction SilentlyContinue
 if ($listening) {
