@@ -2,9 +2,10 @@
 # Start local MySQL 8 (no-install build, port 3306)
 # Usage: right-click and choose "Run with PowerShell", or run .\start_mysql.ps1 in a terminal
 
-$mysqld  = "C:\Users\a7268\mysql\mysql-8.0.29-winx64\bin\mysqld.exe"
-$basedir = "C:/Users/a7268/mysql/mysql-8.0.29-winx64"
-$datadir = "C:/Users/a7268/mysql/data"
+$mysqlHome = Join-Path $env:USERPROFILE "mysql\mysql-8.0.29-winx64"
+$mysqld  = Join-Path $mysqlHome "bin\mysqld.exe"
+$basedir = $mysqlHome -replace '\', '/'
+$datadir = (Join-Path $env:USERPROFILE "mysql\data") -replace '\', '/'
 
 $listening = Get-NetTCPConnection -LocalPort 3306 -State Listen -ErrorAction SilentlyContinue
 if ($listening) {
