@@ -1,5 +1,14 @@
 # Hero Hotel
 
+COMP3019J Web 应用开发小组项目 · 酒店预订与前台管理系统
+
+- **技术栈**：Python 3.12 · Flask · MySQL 8 / InnoDB · Jinja · HTML / CSS / JS
+- **功能概览**：住客端（房型搜索、预订与订单管理）· 经理端（房型/库存、定价、员工、黑名单、审计、入住率报表）· 前台端（入住办理、房态与任务）
+- **小组成员**：[@Q1jiu](https://github.com/Q1jiu) · [@GuDongRui](https://github.com/GuDongRui) · [@ZJZTMNB](https://github.com/ZJZTMNB) · [@George-ui-ai](https://github.com/George-ui-ai)
+- **项目文档**：[代码结构](docs/code-structure.md) · [分房策略](docs/allocation-strategy.md) · [跨角色数据流](docs/cross-role-data-flow.md)
+
+---
+
 COMP3019J Group 6. The Flask application shares one MySQL 8 / InnoDB database across
 the guest portal and manager console. Pages use server-rendered Jinja, HTML and CSS.
 Forms use Flask-WTF CSRF protection and Flask-Login sessions.
