@@ -2,7 +2,7 @@
 # One-click shutdown: Web + MySQL
 # Usage: powershell -ExecutionPolicy Bypass -File .\stop_all.ps1
 
-$mysqladmin = "C:\Users\a7268\mysql\mysql-8.0.29-winx64\bin\mysqladmin.exe"
+$mysqladmin = Join-Path $env:USERPROFILE "mysql\mysql-8.0.29-winx64\bin\mysqladmin.exe"
 
 # 1) Stop the web app (the process listening on 5000)
 $web = Get-NetTCPConnection -LocalPort 5000 -State Listen -ErrorAction SilentlyContinue
